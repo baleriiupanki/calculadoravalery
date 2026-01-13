@@ -1,0 +1,1 @@
+{"name":"cli","label":"CLI Application","description":"A command-line application with basic argument parsing.","categories":["dart","cli"],"entrypoint":"bin/__projectName__.dart"}
